@@ -20,7 +20,7 @@ public class CalculadoraIMC {
         // entrada de dados
         dados = JOptionPane.showInputDialog("Digite o seu peso (em KG): ");
         peso = Float.parseFloat(dados);
-        dados = JOptionPane.showInputDialog("Digite a sua altura (em M): ");
+        dados = JOptionPane.showInputDialog("Digite a sua altura (em CM): ");
         altura = Float.parseFloat(dados);
         
         // cálculo IMC
